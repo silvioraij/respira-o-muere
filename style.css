@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F8EFEB;
+    color: #5D768E;
+    overflow: hidden;
+}
+
+.screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.hidden {
+    display: none;
+}
+
+#logo-text {
+    font-size: 2rem;
+    color: #5D768E;
+    margin-bottom: 20px;
+}
+
+#start-screen h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+#start-screen h2 {
+    font-size: 1.2rem;
+    margin: 10px 0 30px 0;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #5D768E;
+    color: #F8EFEB;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#game-screen {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#stats-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    margin-top: 10px;
+}
+
+#oxygen-bar-container {
+    width: 60%;
+    height: 20px;
+    border: 2px solid #5D768E;
+    background-color: #C8B39B;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#oxygen-bar {
+    height: 100%;
+    width: 100%;
+    background-color: #5D768E;
+    transition: width 0.2s linear;
+}
+
+#breath-indicator {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #5D768E;
+    margin-left: 20px;
+    transform: scale(1);
+    transition: transform 0.5s ease-out;
+}
+
+#game-area {
+    position: relative;
+    width: 90%;
+    height: 60vh;
+    border: 2px solid #5D768E;
+    background-color: #F8EFEB;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+#player {
+    position: absolute;
+    bottom: 10px;
+    left: 10%;
+    width: 40px;
+    height: 40px;
+    background-color: #5D768E;
+    border-radius: 5px;
+}
+
+.obstacle {
+    position: absolute;
+    bottom: 10px;
+    width: 40px;
+    height: 40px;
+    background-color: #C8B39B;
+    border-radius: 5px;
+}
+
+#controls {
+    margin-top: 20px;
+}
+
+#controls button {
+    margin: 0 10px;
+}
+
+#end-screen h1 {
+    font-size: 2.5rem;
+}
+
+#end-screen p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
