@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Respira o Muere</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="start-screen" class="screen">
+    <div id="logo-text">Escuela Sati</div>
+    <h1>Respira o Muere</h1>
+    <h2>Un juego de presencia creado por Escuela Sati.</h2>
+    <button id="start-button">Comenzar a respirar</button>
+</div>
+<div id="game-screen" class="screen hidden">
+    <div id="stats-bar">
+        <div id="oxygen-bar-container">
+            <div id="oxygen-bar"></div>
+        </div>
+        <div id="breath-indicator"></div>
+    </div>
+    <div id="game-area">
+        <div id="player"></div>
+    </div>
+    <div id="controls">
+        <button id="inhale-btn">Inhalar</button>
+        <button id="exhale-btn">Exhalar</button>
+    </div>
+</div>
+<div id="end-screen" class="screen hidden">
+    <h1>Solo quien respira, vive.</h1>
+    <p>Distancia recorrida: <span id="distance-stat"></span></p>
+    <p>Regularidad de la respiración: <span id="regularity-stat"></span></p>
+    <p>Pausas: <span id="pauses-stat"></span></p>
+    <button id="restart-button">Jugar de nuevo</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
